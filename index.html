@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>My Professional To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>Мои Задачи</h1>
+        
+        <form id="todo-form">
+            <input type="text" id="todo-input" placeholder="Что нужно сделать?">
+            <button type="submit" id="add-btn">Добавить</button>
+            <div id="error-message" class="error"></div>
+        </form>
+
+        <ul id="todo-list"></ul>
+
+        <button id="open-modal-btn" class="clear-all">Очистить всё</button>
+    </div>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Вы уверены?</h2>
+            <p>Все ваши задачи будут безвозвратно удалены.</p>
+            <div class="modal-buttons">
+                <button id="confirm-clear" class="danger-btn">Да, удалить</button>
+                <button id="close-modal" class="cancel-btn">Отмена</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
